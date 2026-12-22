@@ -36,9 +36,7 @@ bool ipv4_validate_header(
     return true;
 }
 
-static uint16_t ipv4_compute_checksum(
-    const struct ipv4_header *ip)
-{
+static uint16_t ipv4_compute_checksum(const struct ipv4_header *ip){
     uint32_t sum = 0;
 
     sum += (uint16_t)(

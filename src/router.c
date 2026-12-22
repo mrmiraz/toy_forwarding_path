@@ -25,8 +25,7 @@ size_t route_count = 0;
 struct arp_entry arp_table[MAX_ARP_ENTRIES];
 size_t arp_count = 0;
 
-void router_init()
-{
+void router_init(void){
     route_count = 0;
     arp_count = 0;
 
@@ -58,8 +57,7 @@ void router_init()
     };
 }
 
-struct packet *packet_create_demo()
-{
+struct packet *packet_create_demo(void){
     struct packet *pkt = calloc(1, sizeof(*pkt));
 
     if (pkt == NULL){
